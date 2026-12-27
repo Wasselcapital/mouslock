@@ -1,3 +1,4 @@
+@font-face{font-family:Alegreya;font-weight:800;src:url(f/alegreya-sc.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Caslon;src:url(f/caslon.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Caslon;font-style:italic;src:url(f/caslon-i.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Oswald;font-weight:300 700;src:url(f/oswald.woff2) format("woff2");font-display:swap}
@@ -107,7 +108,7 @@ body[data-view=home] #app{height:100dvh;padding-bottom:0}
 .closed{position:relative;margin-bottom:12px}.closed img{height:clamp(110px,100dvh - 540px,270px);margin:-8px auto -40px}
 .closed .paper{position:relative}.closed small{display:block}
 .files li{display:flex;gap:12px;margin-bottom:10px;padding:12px 14px}
-.token{flex:none;display:block;width:46px}.token img{width:100%}
+.token{flex:none;display:block;width:58px;transform:rotate(-2deg)}li:nth-child(2n)>.token,button:nth-child(2n)>.token{transform:rotate(2deg)}.pawn{transform:none!important}.token img{width:100%}
 .clue{margin-top:5px;padding-top:5px;border-top:1px solid #b9a986;color:#174b38}
 .locked{background:var(--papier-use)}.locked .token{filter:grayscale(1) brightness(.75)}.locked p{font-style:italic;color:#54472f}
 .done{text-align:center;color:var(--ivoire);margin:-8px 0 12px}
@@ -125,9 +126,9 @@ body[data-view=home] #app{height:100dvh;padding-bottom:0}
 .cell>.token{width:92%;filter:drop-shadow(0 2px 3px #000a)}
 .maybe{display:grid;grid-template-columns:1fr 1fr;width:94%}.maybe.n9{grid-template-columns:repeat(3,1fr)}.maybe .token{width:100%}
 .no{width:56%;aspect-ratio:1;background:linear-gradient(45deg,transparent 43%,#fff 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,#fff 43% 57%,transparent 57%);filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 1px #000)}
-.room{position:absolute;transform:translate(-50%,-50%);background:#efe5cf;color:var(--encre);font-size:11px;line-height:1;padding:3px 7px;border-radius:9px;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px #0008}
+.room{position:absolute;transform:translate(-50%,-50%);background:#f3f0f5;color:#4a4354;border:1.5px solid #6f6878;font:800 11px/1 Alegreya,var(--num);font-variant:small-caps;font-size:12px;padding:1px 6px 2px;border-radius:9px;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px #0008}
 .side{display:grid;gap:12px;margin:18px 0 12px}
-.clues li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid #cbbd9c;line-height:1.3}.clues ul{margin-top:8px}.clues .token{width:34px}.clues b{font-weight:400;color:#174b38;font-size:18px;display:block}.clues em{margin-left:auto;font:500 18px var(--num)}.clues .ok{opacity:.62}
+.clues li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid #cbbd9c;line-height:1.3}.clues ul{margin-top:8px}.clues .token{width:50px;margin:-2px 0}.clues b{font-weight:400;color:#174b38;font-size:18px;display:block}.clues em{margin-left:auto;font:500 18px var(--num)}.clues .ok{opacity:.62}
 .rules p{margin-top:8px;padding-top:8px;border-top:1px solid #cbbd9c;font-size:16px}
 .veil{position:fixed;inset:0;background:#06100cb0;z-index:10}
 .sheet{position:fixed;z-index:11;left:0;right:0;bottom:0;max-width:440px;margin:auto;background:var(--papier);padding:8px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px #000a;animation:monte .2s ease-out}
@@ -173,7 +174,7 @@ body:is([data-view=m57],[data-view=accuse]) .toast{bottom:calc(86px + env(safe-a
 @media (min-width:980px){
   body[data-view=m57] #app{max-width:1060px;padding-top:2vh}
   .murdoku{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start}
-  .board{margin:0}.board,.house{max-width:calc(100vh - 230px)}.side{margin:18px 0 0}.room{font-size:14px;padding:4px 10px}
+  .board{margin:0}.board,.house{max-width:calc(100vh - 230px)}.side{margin:18px 0 0}.room{font-size:18px;padding:2px 12px 4px;border-width:2px;border-radius:14px}
   body[data-view=m57] .foot{width:calc(100% - 408px);max-width:calc(100vh - 230px);margin:0;padding-left:18px;padding-right:0}
   .board{position:sticky;top:16px}
 }
