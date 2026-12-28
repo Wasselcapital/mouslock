@@ -169,7 +169,7 @@ body[data-view=soon]:after{content:"";position:fixed;inset:0;z-index:-1;backgrou
 .toast{position:fixed;z-index:13;left:16px;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));max-width:400px;margin:auto;background:var(--papier);box-shadow:var(--ombre),0 0 0 1px #0003;padding:14px 16px;text-align:center;font-size:18px;border-radius:2px;pointer-events:none;animation:monte .22s ease-out}.toast.bad{background:var(--rouge);color:#fff}
 body:is([data-view=code],[data-view=m97],[data-view=machine],[data-view=hint]) .toast{bottom:auto;top:calc(100px + env(safe-area-inset-top))}
 
-body:is([data-view=m57],[data-view=accuse]) .toast{bottom:calc(86px + env(safe-area-inset-bottom))}
+body:is([data-view=m99],[data-view=accuse]) .toast{bottom:calc(86px + env(safe-area-inset-bottom))}
 .legend ul{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin-top:10px}.legend li{display:flex;align-items:center;gap:10px;font-size:16px}.legend i{background-image:url(img/maison.webp);border-radius:3px;flex:none}
 
 /* Fin */
@@ -188,10 +188,10 @@ body:is([data-view=m57],[data-view=accuse]) .toast{bottom:calc(86px + env(safe-a
   .sheet{bottom:50%;transform:translateY(50%);animation:none;border-radius:2px;padding-bottom:20px}
 }
 @media (min-width:980px){
-  body[data-view=m57] #app{max-width:1060px;padding-top:2vh}
+  body[data-view=m99] #app{max-width:1060px;padding-top:2vh}
   .murdoku{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start}
   .board{margin:0}.board,.house{max-width:calc(100vh - 230px)}.side{margin:18px 0 0}.room{font-size:18px;padding:2px 12px 4px;border-width:2px;border-radius:14px}
-  body[data-view=m57] .foot{width:calc(100% - 408px);max-width:calc(100vh - 230px);margin:0;padding-left:18px;padding-right:0}
+  body[data-view=m99] .foot{width:calc(100% - 408px);max-width:calc(100vh - 230px);margin:0;padding-left:18px;padding-right:0}
   .board{position:sticky;top:16px}
 }
 @media (max-height:640px){.key{height:56px}.tools img{height:70px}.home .clock{width:214px}.home .clock b{font-size:38px}.bar{min-height:76px}.clock{width:168px}.lock{width:44vw}.magnify{width:56vw}}
